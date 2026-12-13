@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>StackVerdict</title>
+    <link>http://localhost:8780/</link>
+    <description>Objective Benchmarks, Comparisons &amp; Pricing Guides for Developers and Creators</description>
+    <item>
+      <title>Best Cursor Alternatives for Developers &amp; Lean Teams</title>
+      <link>http://localhost:8780/ai-tools/best-cursor-alternatives-for-developers-lean-teams/</link>
+      <guid>http://localhost:8780/ai-tools/best-cursor-alternatives-for-developers-lean-teams/</guid>
+      <description>Objective comparison of Cursor vs ElevenLabs: pricing tiers, free plans, pros, cons, and best alternatives for ai tools.</description>
+      <pubDate>2026-12-13T05:15:29+00:00</pubDate>
+    </item>
+    <item>
+      <title>Best Rojo Alternatives for Developers &amp; Lean Teams</title>
+      <link>http://localhost:8780/roblox/best-rojo-alternatives-for-developers-lean-teams/</link>
+      <guid>http://localhost:8780/roblox/best-rojo-alternatives-for-developers-lean-teams/</guid>
+      <description>Objective comparison of Rojo vs ElevenLabs: pricing tiers, free plans, pros, cons, and best alternatives for roblox.</description>
+      <pubDate>2026-12-13T05:16:36+00:00</pubDate>
+    </item>
+    <item>
+      <title>Best ElevenLabs Alternatives for Developers &amp; Lean Teams</title>
+      <link>http://localhost:8780/ai-tools/best-elevenlabs-alternatives-for-developers-lean-teams/</link>
+      <guid>http://localhost:8780/ai-tools/best-elevenlabs-alternatives-for-developers-lean-teams/</guid>
+      <description>Objective comparison of ElevenLabs vs Cursor: pricing tiers, free plans, pros, cons, and best alternatives for ai tools.</description>
+      <pubDate>2026-12-12T04:49:23+00:00</pubDate>
+    </item>
+    <item>
+      <title>How to Cut Cloud &amp; Backend Costs Using Supabase and DigitalOcean</title>
+      <link>http://localhost:8780/developer-tools/how-to-cut-cloud-backend-costs-using-supabase-and-digitalocean/</link>
+      <guid>http://localhost:8780/developer-tools/how-to-cut-cloud-backend-costs-using-supabase-and-digitalocean/</guid>
+      <description>Objective comparison of Supabase vs DigitalOcean: pricing tiers, free plans, pros, cons, and best alternatives for developer tools.</description>
+      <pubDate>2026-12-12T04:45:00+00:00</pubDate>
+    </item>
+    <item>
+      <title>Best Sentry Alternatives for Developers &amp; Lean Teams</title>
+      <link>http://localhost:8780/developer-tools/best-sentry-alternatives-for-developers-lean-teams/</link>
+      <guid>http://localhost:8780/developer-tools/best-sentry-alternatives-for-developers-lean-teams/</guid>
+      <description>Objective comparison of Sentry vs Supabase: pricing tiers, free plans, pros, cons, and best alternatives for developer tools.</description>
+      <pubDate>2026-12-12T04:48:18+00:00</pubDate>
+    </item>
+    <item>
+      <title>Supabase vs DigitalOcean: Pricing, Architecture &amp; Production Trade-Offs</title>
+      <link>http://localhost:8780/developer-tools/supabase-vs-digitalocean-pricing-architecture-production-trade-offs/</link>
+      <guid>http://localhost:8780/developer-tools/supabase-vs-digitalocean-pricing-architecture-production-trade-offs/</guid>
+      <description>Objective comparison of Supabase vs DigitalOcean: pricing tiers, free plans, pros, cons, and best alternatives for developer tools.</description>
+      <pubDate>2026-12-11T16:20:43+00:00</pubDate>
+    </item>
+    <item>
+      <title>Best DigitalOcean Alternatives for Developers &amp; Lean Teams</title>
+      <link>http://localhost:8780/developer-tools/best-digitalocean-alternatives-for-developers-lean-teams/</link>
+      <guid>http://localhost:8780/developer-tools/best-digitalocean-alternatives-for-developers-lean-teams/</guid>
+      <description>Objective comparison of DigitalOcean vs Neon: pricing tiers, free plans, pros, cons, and best alternatives for developer tools.</description>
+      <pubDate>2026-12-11T16:22:09+00:00</pubDate>
+    </item>
+    <item>
+      <title>Best Neon Alternatives for Developers &amp; Lean Teams</title>
+      <link>http://localhost:8780/developer-tools/best-neon-alternatives-for-developers-lean-teams/</link>
+      <guid>http://localhost:8780/developer-tools/best-neon-alternatives-for-developers-lean-teams/</guid>
+      <description>Objective comparison of Neon vs Supabase: pricing tiers, free plans, pros, cons, and best alternatives for developer tools.</description>
+      <pubDate>2026-12-11T16:24:06+00:00</pubDate>
+    </item>
+  </channel>
+</rss>
