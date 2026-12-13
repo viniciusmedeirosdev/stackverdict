@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Cloud SaaS &amp; LLM API Monthly Cost Calculator | StackVerdict</title>
 <meta name="description" content="Interactive calculator to estimate monthly LLM API and managed Postgres costs for developers.">
-<link rel="canonical" href="http://localhost:8780/tools/saas-cost-calculator/">
-<link rel="alternate" type="application/rss+xml" title="StackVerdict RSS" href="http://localhost:8780/rss.xml">
+<link rel="canonical" href="https://viniciusmedeirosdev.github.io/stackverdict/tools/saas-cost-calculator/">
+<link rel="alternate" type="application/rss+xml" title="StackVerdict RSS" href="https://viniciusmedeirosdev.github.io/stackverdict/rss.xml">
 <meta property="og:title" content="Cloud SaaS &amp; LLM API Monthly Cost Calculator">
 <meta property="og:description" content="Interactive calculator to estimate monthly LLM API and managed Postgres costs for developers.">
-<meta property="og:url" content="http://localhost:8780/tools/saas-cost-calculator/">
+<meta property="og:url" content="https://viniciusmedeirosdev.github.io/stackverdict/tools/saas-cost-calculator/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="StackVerdict">
 <meta name="twitter:card" content="summary_large_image">
@@ -65,13 +68,13 @@ footer.site-footer{border-top:1px solid var(--border);padding:28px 0;color:var(-
 <body>
 <header class="site-header">
   <div class="container nav-bar">
-    <a class="brand" href="/">StackVerdict<span>.</span></a>
-    <nav class="nav-links" aria-label="Primary"><a href="/ai-tools/">Ai Tools</a><a href="/developer-tools/">Developer Tools</a><a href="/roblox/">Roblox</a><a href="/game-development/">Game Development</a><a href="/comparisons/">Comparisons</a><a href="/guides/">Guides</a><a href="/reviews/">Reviews</a><a href="/alternatives/">Alternatives</a><a href="/tools/saas-cost-calculator/">Calculator</a></nav>
+    <a class="brand" href="/stackverdict/">StackVerdict<span>.</span></a>
+    <nav class="nav-links" aria-label="Primary"><a href="/stackverdict/ai-tools/">Ai Tools</a><a href="/stackverdict/developer-tools/">Developer Tools</a><a href="/stackverdict/roblox/">Roblox</a><a href="/stackverdict/game-development/">Game Development</a><a href="/stackverdict/comparisons/">Comparisons</a><a href="/stackverdict/guides/">Guides</a><a href="/stackverdict/reviews/">Reviews</a><a href="/stackverdict/alternatives/">Alternatives</a><a href="/stackverdict/tools/saas-cost-calculator/">Calculator</a></nav>
   </div>
 </header>
 <main class="container">
 
-<nav class="breadcrumbs"><a href="/">Home</a> / <a href="/developer-tools/">Developer Tools</a> / Cloud & API Cost Calculator</nav>
+<nav class="breadcrumbs"><a href="/stackverdict/">Home</a> / <a href="/stackverdict/developer-tools/">Developer Tools</a> / Cloud & API Cost Calculator</nav>
 <h1>Cloud SaaS, Postgres & LLM API Monthly Cost Estimator</h1>
 <div class="disclosure">Disclosure: Some links on this page may be partner or affiliate links. If you purchase through them, we may earn a commission at no extra cost to you. We only recommend verified tools based on objective research.</div>
 <p>Estimate monthly infrastructure and LLM token expenses before choosing a plan, then compare verified free tiers below.</p>
@@ -87,10 +90,10 @@ footer.site-footer{border-top:1px solid var(--border);padding:28px 0;color:var(-
 <script>
 (function(){
   function calc(){
-    var u=parseFloat(document.getElementById('c-users').value||0);
-    var t=parseFloat(document.getElementById('c-tokens').value||0);
-    var r=parseFloat(document.getElementById('c-rate').value||0);
-    var db=parseFloat(document.getElementById('c-db').value||0);
+    var u=Math.max(0,parseFloat(document.getElementById('c-users').value||0));
+    var t=Math.max(0,parseFloat(document.getElementById('c-tokens').value||0));
+    var r=Math.max(0,parseFloat(document.getElementById('c-rate').value||0));
+    var db=Math.max(0,parseFloat(document.getElementById('c-db').value||0));
     var llm=((u*t)/1000000)*r;
     var dbCost=db<=0.5?0:(db<=8?19:25+(db-8)*0.125);
     document.getElementById('c-result').textContent='Estimated Monthly Stack Cost: $'+(llm+dbCost).toFixed(2)+'/mo ($'+llm.toFixed(2)+' AI API + $'+dbCost.toFixed(2)+' Managed Postgres)';
@@ -100,16 +103,16 @@ footer.site-footer{border-top:1px solid var(--border);padding:28px 0;color:var(-
 })();
 </script>
 <h2>Recommended Verified Infrastructure Platforms</h2>
-<div class="grid-2"><div class="card"><h3>DigitalOcean</h3><p>Predictable cloud VPS, managed Postgres, and indie SaaS hosting</p><a class="btn-cta" href="/go/digitalocean" rel="sponsored nofollow noopener">Check DigitalOcean Pricing</a></div><div class="card"><h3>Supabase</h3><p>Full-stack Postgres backend with Auth, Realtime, Storage, and pgvector</p><a class="btn-cta" href="/go/supabase" rel="sponsored nofollow noopener">Check Supabase Pricing</a></div><div class="card"><h3>Neon</h3><p>Serverless PostgreSQL with instant database branching and scale-to-zero</p><a class="btn-cta" href="/go/neon" rel="sponsored nofollow noopener">Check Neon Pricing</a></div></div>
+<div class="grid-2"><div class="card"><h3>DigitalOcean</h3><p>Predictable cloud VPS, managed Postgres, and indie SaaS hosting</p><a class="btn-cta" href="/stackverdict/go/digitalocean/" rel="sponsored nofollow noopener">Check DigitalOcean Pricing</a></div><div class="card"><h3>Supabase</h3><p>Full-stack Postgres backend with Auth, Realtime, Storage, and pgvector</p><a class="btn-cta" href="/stackverdict/go/supabase/" rel="sponsored nofollow noopener">Check Supabase Pricing</a></div><div class="card"><h3>Neon</h3><p>Serverless PostgreSQL with instant database branching and scale-to-zero</p><a class="btn-cta" href="/stackverdict/go/neon/" rel="sponsored nofollow noopener">Check Neon Pricing</a></div><div class="card"><h3>ElevenLabs</h3><p>Low-latency AI text-to-speech, game NPC voiceovers, and multilingual dubbing API</p><a class="btn-cta" href="/stackverdict/go/elevenlabs/" rel="sponsored nofollow noopener">Check ElevenLabs Pricing</a></div></div>
 
 </main>
 <footer class="site-footer">
   <div class="container">
     <p><strong>StackVerdict</strong> — Objective Benchmarks, Comparisons &amp; Pricing Guides for Developers and Creators</p>
     <p style="margin-top:8px">Disclosure: Some links on this page may be partner or affiliate links. If you purchase through them, we may earn a commission at no extra cost to you. We only recommend verified tools based on objective research.</p>
-    <p style="margin-top:8px"><a href="/sitemap.xml">Sitemap</a> · <a href="/rss.xml">RSS Feed</a> · <a href="/comparisons/">Comparisons</a> · <a href="/alternatives/">Alternatives</a></p>
+    <p style="margin-top:8px"><a href="/stackverdict/sitemap.xml">Sitemap</a> · <a href="/stackverdict/rss.xml">RSS Feed</a> · <a href="/stackverdict/comparisons/">Comparisons</a> · <a href="/stackverdict/alternatives/">Alternatives</a></p>
   </div>
 </footer>
-<script>try{if(!navigator.webdriver){fetch('/api/track/pageview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path:location.pathname,referrer:document.referrer||''}),keepalive:true}).catch(function(){});}}catch(e){}</script>
+<script>try{if(!navigator.webdriver&&(location.hostname==='localhost'||location.hostname==='127.0.0.1')){fetch('/api/track/pageview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path:location.pathname,referrer:document.referrer||''}),keepalive:true}).catch(function(){});}}catch(e){}</script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 User-agent: *
-Allow: /
-Disallow: /go/
-Disallow: /api/
-Sitemap: http://localhost:8780/sitemap.xml
+Allow: /stackverdict/
+Disallow: /stackverdict/go/
+Disallow: /stackverdict/api/
+Sitemap: https://viniciusmedeirosdev.github.io/stackverdict/sitemap.xml
